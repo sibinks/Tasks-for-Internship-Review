@@ -19,17 +19,17 @@ function App() {
                 
                 <main className="app-content">
                     <section className="section">
-                        <h2 className="section-title">Add New Expense</h2>
+                        <h2 className="section-title">💰 Add New Expense</h2>
                         <ExpenseForm onAdd={() => setRefresh(!refresh)} />
                     </section>
                     
                     <section className="section">
-                        <h2 className="section-title">Filter Expenses</h2>
+                        <h2 className="section-title">🔍 Filter & Search</h2>
                         <Filter filter={filter} setFilter={setFilter} />
                     </section>
                     
-                    <section className="section">
-                        <h2 className="section-title">Your Expenses</h2>
+                    <section className="section full-width">
+                        <h2 className="section-title">📊 Expense Overview</h2>
                         <ExpenseList filter={filter} key={refresh} />
                     </section>
                 </main>
